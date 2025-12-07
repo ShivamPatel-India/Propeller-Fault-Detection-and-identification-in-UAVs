@@ -1,0 +1,44 @@
+# UAV Fault Detection - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Metrics and Evaluation
+scikit-metrics>=0.1.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Configuration Management
+pyyaml>=6.0
+
+# Jupyter (for exploratory analysis - optional)
+jupyter>=1.0.0
+ipykernel>=6.23.0
+
+# File I/O
+openpyxl>=3.1.0  # For Excel files if needed
+
+# System Utilities
+psutil>=5.9.0  # For monitoring GPU/CPU usage
+
+# Optional: For advanced signal processing (if we implement custom DWT/FFT)
+# scipy>=1.10.0
+# pywavelets>=1.4.0
+
+# Note: CUDA toolkit should be installed separately based on your GPU
+# For NVIDIA GeForce MX130, CUDA 11.x or 12.x is recommended
+# Visit: https://pytorch.org/get-started/locally/ for CUDA-specific installation
