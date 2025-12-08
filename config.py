@@ -472,6 +472,7 @@ MODEL_CONFIGS = {
     }
 }
 
+
 # Drone configuration mapping
 DRONE_CONFIG = {
     'bebop': {

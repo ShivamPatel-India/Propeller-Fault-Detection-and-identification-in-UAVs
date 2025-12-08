@@ -40,8 +40,8 @@ logs/
 *.log
 
 # Results - EXCLUDED (generated outputs)
-results/plots/
-results/metrics/
+# results/plots/
+# results/metrics/
 
 # Experiments output
 experiments/*/
